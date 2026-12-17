@@ -1240,6 +1240,8 @@ it, and it can be changed with the [Outcome Restarts][7ef5] and the
 
 - \[reader\] **TRIAL** *[TRIAL-EVENT][b36a] (:TRIAL)*
 
+    The `TRIAL` object associated with this event.
+
 <a id="x-28TRY-3ATRIAL-START-20CONDITION-29"></a>
 
 - \[condition\] **TRIAL-START** *[TRIAL-EVENT][b36a]*
@@ -1596,13 +1598,21 @@ dropped.
 
 - \[reader\] **NESTED-CONDITION** *[UNHANDLED-ERROR][8f78] (:CONDITION = 'NIL)*
 
+    The unhandled condition.
+
 <a id="x-28TRY-3ABACKTRACE-OF-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 
 - \[reader\] **BACKTRACE-OF** *[UNHANDLED-ERROR][8f78] (:BACKTRACE = 'NIL)*
 
+    A string if [`*GATHER-BACKTRACE*`][a41d] was true when this
+    event was signalled, `NIL` otherwise.
+
 <a id="x-28TRY-3ADEBUGGER-INVOKED-P-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 
 - \[reader\] **DEBUGGER-INVOKED-P** *[UNHANDLED-ERROR][8f78] (:DEBUGGER-INVOKED-P = 'NIL)*
+
+    True if [`NESTED-CONDITION`][0aad] was caught by a trial's
+    [`*DEBUGGER-HOOK*`][1cdc], `NIL` if it was caught by its [`ERROR`][669b] handler.
 
 <a id="x-28TRY-3A-2AGATHER-BACKTRACE-2A-20VARIABLE-29"></a>
 

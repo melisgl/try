@@ -948,6 +948,8 @@ Check Restarts.
 
 - [reader] TRIAL TRIAL-EVENT (:TRIAL)
 
+    The TRIAL object associated with this event.
+
 - [condition] TRIAL-START TRIAL-EVENT
 
     TRIAL-START is signalled when a test function
@@ -1244,9 +1246,17 @@ dropped.
 
 - [reader] NESTED-CONDITION UNHANDLED-ERROR (:CONDITION = 'NIL)
 
+    The unhandled condition.
+
 - [reader] BACKTRACE-OF UNHANDLED-ERROR (:BACKTRACE = 'NIL)
 
+    A string if *GATHER-BACKTRACE* was true when this
+    event was signalled, NIL otherwise.
+
 - [reader] DEBUGGER-INVOKED-P UNHANDLED-ERROR (:DEBUGGER-INVOKED-P = 'NIL)
+
+    True if NESTED-CONDITION was caught by a trial's
+    *DEBUGGER-HOOK*, NIL if it was caught by its ERROR handler.
 
 - [variable] *GATHER-BACKTRACE* T
 
